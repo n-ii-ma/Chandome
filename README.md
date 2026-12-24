@@ -22,9 +22,9 @@ Built with Expo in TypeScript, this app gives today's date in Gregorian, Jalali,
 
 Project is created with:
 
-- Expo v57
-- React Native v0.86
-- React v19.2
+- Expo v58
+- React Native v0.88
+- React v19.3
 - TypeScript v6
 - React Native Reanimated v4
 
