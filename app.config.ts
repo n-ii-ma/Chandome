@@ -45,6 +45,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   plugins: [
     "expo-router",
+    "expo-image",
+    "expo-status-bar",
+    "expo-observe",
     ["react-native-android-widget", widgetConfig],
     ["expo-font", { fonts: ["./assets/fonts/Vazirmatn-Regular.ttf"] }],
     [
