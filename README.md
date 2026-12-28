@@ -1,4 +1,7 @@
-[![MIT License](https://img.shields.io/badge/License-MIT-blue)](https://opensource.org/licenses/MIT)
+[![Expo](https://img.shields.io/badge/Expo-58.0-000020?logo=expo&logoColor=white)](https://expo.dev/)
+[![React Native](https://img.shields.io/badge/React_Native-0.88-61DAFB?logo=react&logoColor=black)](https://reactnative.dev/)
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://www.android.com/)
+[![License](https://img.shields.io/badge/License-PolyForm_Noncommercial-blue)](LICENSE)
 
 # Emrooz Chandome?
 
@@ -65,9 +68,3 @@ You are welcome to view, use, modify, and share this project for non-commercial 
 Commercial use, including selling this project, incorporating it into paid products or services, or distributing it as part of a commercial offering, is prohibited without prior written permission.
 
 See the LICENSE file for the full license text.
-
-## Contact
-
-Created by [n-ii-ma](https://github.com/n-ii-ma)
-
-Feel free to contact me!
