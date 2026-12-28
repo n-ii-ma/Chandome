@@ -15,7 +15,6 @@ An Android App which Gives Today's Date in Gregorian, Jalali, and Hijri Calendar
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [License](#license)
-- [Contact](#contact)
 
 ## General Info
 
