@@ -37,6 +37,12 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       backgroundImage: "./assets/icons/icon_background.png",
       monochromeImage: "./assets/icons/icon_monochrome.png",
     },
+    blockedPermissions: [
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.VIBRATE",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+    ],
     predictiveBackGestureEnabled: false,
     package: "com.nima96.Chandome",
   },
