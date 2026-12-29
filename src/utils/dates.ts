@@ -5,8 +5,6 @@ import type { GetJalaliTodayArgs } from "@/global/types";
 
 import convertToFarsi from "./numberConversion";
 
-const today = new Date();
-
 const GREGORIAN_MONTHS = [
   "January",
   "February",
@@ -38,6 +36,8 @@ const HIJRI_MONTHS = [
 ];
 
 export const getGregorianToday = (): string => {
+  const today = new Date();
+
   const year = today.getFullYear();
   const month = GREGORIAN_MONTHS[today.getMonth()];
   const day = today.getDate();
@@ -46,6 +46,8 @@ export const getGregorianToday = (): string => {
 };
 
 export const getJalaliToday = (): GetJalaliTodayArgs => {
+  const today = new Date();
+
   const brief = format(today, "yyyy/MM/dd");
   const verbose = convertToFarsi(format(today, "eeee، d MMMM yyyy"));
 
@@ -56,6 +58,8 @@ export const getJalaliToday = (): GetJalaliTodayArgs => {
 };
 
 export const getHijriToday = (): string => {
+  const today = new Date();
+
   const { year, month, day } = gregorianToHijri({
     year: today.getFullYear(),
     month: today.getMonth() + 1, // Month number in Javascript Date API is zero-based
